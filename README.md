@@ -100,7 +100,7 @@ Rastreamento de ônibus em tempo real com a API **Olho Vivo (SPTrans)** e **Goog
 - **Solução:** **renderização por viewport**, reduzindo consumo de memória e eliminando travamentos.
 - **Stack:** `Flutter` · `Dart` · `Google Maps` · `REST API` · `Performance`
 
-[Ver código →](https://github.com/mobile-leo?tab=repositories)
+[Ver repositório →](https://github.com/mobile-leo/BusTracker-Flutter)
 
 ---
 
@@ -130,17 +130,49 @@ App Flutter que consome a **API do TMDB**, com foco em **escalabilidade** e **pe
 
 ## Experiência Profissional
 
-**Desenvolvedor Mobile & Full Stack (Freelancer)** | Ago 2025 – Atual
-Apps **Flutter** com **+10 mil downloads**, **CI/CD** com **Fastlane** e **GitHub Actions** (**-40%** no tempo de entrega às lojas) e projetos **Full Stack** com **Node.js**.
+### Desenvolvedor Mobile & Full Stack | Freelancer
+**Ago 2025 – Atual**
 
-**Desenvolvedor Mobile, React Native & Flutter | Codifica.pro** | Set 2024 – Ago 2025
-Liderança técnica em soluções para microempresas e pequenos ERPs, com integração de SDKs (**Firebase**, push, auth social) e **APIs REST** com otimização de latência.
+- Desenvolvimento de apps **Flutter** com **+10.000 downloads** nas lojas.
+- **CI/CD** com **Fastlane** e **GitHub Actions**, reduzindo em **40%** o tempo de entrega às lojas.
+- Projetos **Full Stack** com **Node.js** e **TypeScript**.
 
-**Desenvolvedor Full Stack (Freelancer)** | Mar 2020 – Jul 2024
-Sistemas mobile e sites corporativos, cobrindo o ciclo completo com arquitetura limpa.
+`Flutter` · `Dart` · `Fastlane` · `GitHub Actions` · `Node.js` · `TypeScript`
 
-**Desenvolvedor Android | MetaPrime Sistemas** | Jun 2019 – Fev 2020
-Manutenção de aplicações **Android nativas**, garantindo estabilidade e suporte técnico.
+### Desenvolvedor Full Stack | Codifica.Pro
+**2024 – 2025**
+
+- Liderança técnica em soluções para microempresas e pequenos ERPs, do mobile ao backend.
+- Integração de SDKs (**Firebase**, push notifications, login social) e **APIs REST** com otimização de latência.
+- Aplicação de **Clean Architecture** e **SOLID** para manter o código escalável e testável.
+
+`React Native` · `Flutter` · `Node.js` · `Firebase` · `REST APIs` · `Clean Architecture`
+
+### Desenvolvedor de Aplicativos Móveis | Raro Labs
+**2023 – 2024** · Tempo integral
+
+- Desenvolvimento e evolução de aplicativos móveis em ambiente de produto, com ciclo completo de entrega.
+- Trabalho em equipe com **Git**, code review e boas práticas de arquitetura.
+- Publicação e manutenção de apps na **Google Play** e **App Store**.
+
+`Flutter` · `Dart` · `Mobile` · `Git` · `Google Play` · `App Store`
+
+### Desenvolvedor Flutter | Blanko
+**2021 – 2023** · Tempo integral
+
+- Início da carreira como **Flutter Developer**, construindo apps do zero até a publicação nas lojas.
+- Gerenciamento de estado, consumo de **APIs REST** e integração com **Firebase**.
+- Base sólida em **Dart**, **Design Patterns** e princípios **SOLID**.
+
+`Flutter` · `Dart` · `Firebase` · `REST APIs` · `State Management`
+
+### Suporte Técnico | Meta Prime Sistemas
+**2020 – 2021**
+
+- Suporte técnico a clientes de sistemas de gestão, com diagnóstico e resolução de problemas.
+- Base em lógica, banco de dados e comunicação com usuários, que sustenta minha visão de produto no desenvolvimento.
+
+`Suporte Técnico` · `Troubleshooting` · `SQL`
 
 ---
 
@@ -160,4 +192,4 @@ Estou **aberto a oportunidades** como **Flutter Developer / Mobile Developer** (
 - **WhatsApp:** [(62) 99286-6099](https://wa.me/5562992866099)
 - **Portfólio:** [mobile-leo.site](https://mobile-leo.site)
 
-<sub>Palavras-chave: Flutter Developer, Desenvolvedor Flutter, Mobile Developer, Desenvolvedor Mobile, Dart, React Native, Clean Architecture, SOLID, Riverpod, BLoC, Firebase, CI/CD, Fastlane, GitHub Actions, REST API, Offline-first, Google Play, App Store, Goiânia.</sub>
+<sub>Palavras-chave: Flutter Developer, Desenvolvedor Flutter, Mobile Developer, Desenvolvedor Mobile, Dart, React Native, Clean Architecture, SOLID, Riverpod, BLoC, Firebase, CI/CD, Fastlane, GitHub Actions, REST API, Offline-first, Google Play, App Store, Full Stack, Node.js, TypeScript, Design Patterns, Goiânia.</sub>
