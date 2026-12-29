@@ -20,7 +20,7 @@
 
 ## Sobre mim
 
-Sou **Desenvolvedor Mobile Flutter** com **+4 anos de experiência** construindo aplicativos **Flutter** e **React Native** do conceito até a publicação na **Google Play** e **App Store**.
+Sou **Desenvolvedor Mobile Flutter** com **+5 anos de experiência** construindo aplicativos **Flutter** e **React Native** do conceito até a publicação na **Google Play** e **App Store**.
 
 Meu foco é entregar apps **escaláveis, testáveis e performáticos**, aplicando **Clean Architecture**, **princípios SOLID** e **Design Patterns**, com pipelines de **CI/CD** que aceleram o ciclo de entrega.
 
